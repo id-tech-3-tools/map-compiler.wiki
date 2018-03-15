@@ -46,7 +46,7 @@ Only use `PassageFlow` VIS, usually hurts FPS.
 
 Usage: `-prtfile <path/to/file.prt>`
 
-Selects `.prt` `file to read.
+Selects `.prt` file to read.
 
 ## Saveprt
 
