@@ -242,7 +242,7 @@ Enable/disable automatic brightness and contrast adjustment based off height.
 
 ## Scale
 
-Usage: `-scale [-tex] [-spawn_ref <N.N>] <N.N> [-v] <path/to/map.bsp>`
+Usage: `-scale [-tex] [-spawn_ref <N.N>] <N.N | XN.N YN.N ZN.N> [-v] <path/to/map.bsp>`
 
 Scales a compiled BSP by the factor of `N.N`. A scale of __0.5__ will halve the size of the map, while a scale of __2.0__ will double the size. When `-tex` is used, texture lock will be disabled when scaling. When `-spawn_ref` is used, spawnpoints, angles, `func_door` lips and `func_plat` heights are scaled by `N.N`. This is a solitary switch and only allows path to a compiled BSP.
 
