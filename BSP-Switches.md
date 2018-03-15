@@ -224,9 +224,9 @@ Water brushes will not be compiled into the BSP.
 
 ## Np
 
-Usage: `-np <N>`
+Usage: `-np <N.N>`
 
-Forces all surfaces to become non-planar with shade angle of `N`.
+Forces all surfaces to become non-planar with shade angle of `N.N`.
 
 ## Onlyents
 
