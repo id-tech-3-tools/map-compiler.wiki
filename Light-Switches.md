@@ -198,12 +198,6 @@ Usage: `-external`
 
 Lightmaps will be saved as external `.tga` images, instead of internal BSP lightmaps. Not to be confused with `-export`.
 
-## Extra
-
-Usage: `-extra`
-
-Deprecate, same as `-super 2`.
-
 ## Extradist
 
 Usage: `-extradist <N.N>`
@@ -215,12 +209,6 @@ Adds extra radius of `N.N` to light entities, decreasing the overall contributio
 Usage: `-extravisnudge`
 
 Nudges luxel origins to a better VIS cluster.
-
-## Extrawide
-
-Usage: `-extrawide`
-
-Deprecate, same as `-super 2 -filter`.
 
 ## Fast
 
@@ -467,12 +455,6 @@ Enables phong shading with a breaking angle of `N.N` degrees.
 Usage: `-sky, -skyscale <N.N>`
 
 Scales sky/sunlights by `N.N`.
-
-## Smooth
-
-Usage: `-smooth`
-
-Deprecate, same as `-samples 2`.
 
 ## Spherical & sphericalscale
 
