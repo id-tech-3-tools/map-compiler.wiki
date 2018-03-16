@@ -1,0 +1,7 @@
+* [Home](https://github.com/isRyven/map-compiler/wiki)
+* [Q3map2 Switches](https://github.com/isRyven/map-compiler/wiki/Q3map2-Switches)
+  * [General Switches](https://github.com/isRyven/map-compiler/wiki/General-Switches)
+  * [Major Switches](https://github.com/isRyven/map-compiler/wiki/Major-Switches)
+    * [BSP Switches](https://github.com/isRyven/map-compiler/wiki/BSP-Switches)
+    * [VIS Switches](https://github.com/isRyven/map-compiler/wiki/VIS-Switches)
+    * [Light Switches](https://github.com/isRyven/map-compiler/wiki/Light-Switches)
