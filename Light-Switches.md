@@ -330,6 +330,12 @@ Usage: `-lowquality`
 
 Enables low quality floodlighting. Currently broken, and just disables floodlighting completely.
 
+## Minsamplesize
+
+Usage: `-minsamplesize <N>`
+
+Sets minimum lightmap sample size to `N`. Power of 2 values recommended.
+
 ## Nocollapse
 
 Usage: `-nocollapse`
