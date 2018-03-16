@@ -166,7 +166,7 @@ Sets maximum per-surface index count to `N`.
 
 Usage: `-minsamplesize <N>`
 
-Sets minimum lightmap sample size to `<N>`. Power of 2 values recommended.
+Sets minimum lightmap sample size to `N`. Power of 2 values recommended.
 
 ## Mv
 
