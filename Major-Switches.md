@@ -1,4 +1,4 @@
-## [[BSP|BSP/BSP-Switches]]
+## [BSP](BSP-Switches)
 
 Usage: `-bsp [options]`
 
