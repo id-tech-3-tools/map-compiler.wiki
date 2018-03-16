@@ -1,5 +1,3 @@
- # General Switches
-
  ## Analyze
 
  Usage: `-analyze [-lumpswap] [-v] <path/to/map.bsp>`
