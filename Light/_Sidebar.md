@@ -16,7 +16,7 @@
       * [-cheap](https://github.com/isRyven/map-compiler/wiki/Light-Switches#cheap)
       * [-cheapgrid](https://github.com/isRyven/map-compiler/wiki/Light-Switches#cheapgrid)
       * [-compensate \<N.N>](https://github.com/isRyven/map-compiler/wiki/Light-Switches#compensate)
-      * [-cpma](https://github.com/isRyven/map-compiler/wiki/Light-Switches#cpma)
+      * [-cpma, -forcevertex](https://github.com/isRyven/map-compiler/wiki/Light-Switches#cpma--forcevertex)
       * [-dark](https://github.com/isRyven/map-compiler/wiki/Light-Switches#dark)
       * [-debug](https://github.com/isRyven/map-compiler/wiki/Light-Switches#debug)
       * [-debugaxis](https://github.com/isRyven/map-compiler/wiki/Light-Switches#debugaxis)

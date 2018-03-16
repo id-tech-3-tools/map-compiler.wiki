@@ -64,9 +64,9 @@ Usage: `-compensate <N.N>`
 
 Scales back lightmap values by 1/`N.N`.
 
-## CPMA
+## CPMA & forcevertex
 
-Usage: `-cpma`
+Usage: `-cpma, -forcevertex`
 
 Enables full vertex lighting calculations including occlusion for all surfaces, including lightmapped ones. Does not make any visual difference on engines that don't support full vertex lighting mode.
 
