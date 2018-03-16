@@ -1,5 +1,3 @@
-# Light Switches
-
 ## Approx
 
 Usage: `-approx <N>`
