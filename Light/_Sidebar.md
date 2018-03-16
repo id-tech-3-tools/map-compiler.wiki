@@ -37,7 +37,7 @@
       * [export](https://github.com/isRyven/map-compiler/wiki/Light-Switches#export)
       * [exposure \<N.N>](https://github.com/isRyven/map-compiler/wiki/Light-Switches#exposure)
       * [external](https://github.com/isRyven/map-compiler/wiki/Light-Switches#external)
-      * [extradist \<N.N>](https://github.com/isRyven/map-compiler/wiki/Light-Switches#extradist)
+      * [extradist, lightnudge \<N.N>](https://github.com/isRyven/map-compiler/wiki/Light-Switches#extradist--lightnudge)
       * [extravisnudge](https://github.com/isRyven/map-compiler/wiki/Light-Switches#extravisnudge)
       * [fast](https://github.com/isRyven/map-compiler/wiki/Light-Switches#fast)
       * [fastbounce](https://github.com/isRyven/map-compiler/wiki/Light-Switches#fastbounce)

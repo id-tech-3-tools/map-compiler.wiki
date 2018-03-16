@@ -196,11 +196,11 @@ Usage: `-external`
 
 Lightmaps will be saved as external `.tga` images, instead of internal BSP lightmaps. Not to be confused with `-export`.
 
-## Extradist
+## Extradist & lightnudge
 
-Usage: `-extradist <N.N>`
+Usage: `-extradist, -lightnudge <N.N>`
 
-Adds extra radius of `N.N` to light entities, decreasing the overall contribution of the light sources. Results in dimmer lights.
+Moves light sources from each sample or point by `N.N`, decreasing the overall contribution of the light sources. Results in dimmer lights. Does not affect sun(s). Only applies to surfacelights if `-faster` is used.
 
 ## Extravisnudge
 
@@ -284,7 +284,7 @@ Scales the lightgrid brightness by factor of `N.N`. Affects both directional and
 
 Usage: `-lightanglehl`
 
-Enables [Half Lambert](https://developer.valvesoftware.com/wiki/Half_Lambert) lighting attenuation.
+Enables [Half Lambert](https://developer.valvesoftware.com/wiki/Half_Lambert) lighting attenuation. Does not affect surfacelights.
 
 ## Lightmapdir
 
