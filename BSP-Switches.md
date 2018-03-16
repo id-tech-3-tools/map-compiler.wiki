@@ -268,7 +268,7 @@ Usage: `-snap <N>`
 
 Snaps brush bevel planes to `N` units.
 
-## sRGBColor & nosRGBColor
+## sRGBcolor & nosRGBcolor
 
 Usage: `-sRGBcolor, -nosRGBcolor`
 
