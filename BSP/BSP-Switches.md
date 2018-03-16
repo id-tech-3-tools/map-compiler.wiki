@@ -1,10 +1,10 @@
-## [[Altsplit|altsplit]]
+## Altsplit
 
 Usage: `-altsplit`
 
 Enables alternative weighting for BSP splitting. Should give higher fps on original Q3 engine.
 
-## [[Automapcoords|automapcoords]]
+## Automapcoords
 
 Usage: `-automapcoords`
 
