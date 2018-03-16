@@ -358,6 +358,12 @@ Usage: `-nogrid`
 
 Disables lightgrid calculation, making all entities fullbright.
 
+## Nolightmap
+
+Usage: `-nolightmap`
+
+Disables lightmap baking, forcing all surfaces vertex lit.
+
 ## Nolightmapsearch
 
 Usage: `-nolightmapsearch`

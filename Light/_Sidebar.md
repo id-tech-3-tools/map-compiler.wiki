@@ -64,6 +64,7 @@
       * [nofastpoint](https://github.com/isRyven/map-compiler/wiki/Light-Switches#nofastpoint)
       * [nofloodstyles](https://github.com/isRyven/map-compiler/wiki/Light-Switches#nofloodstyles)
       * [nogrid](https://github.com/isRyven/map-compiler/wiki/Light-Switches#nogrid)
+      * [nolightmap](https://github.com/isRyven/map-compiler/wiki/Light-Switches#nolightmap)
       * [nolightmapsearch](https://github.com/isRyven/map-compiler/wiki/Light-Switches#nolightmapsearch)
       * [normalmap](https://github.com/isRyven/map-compiler/wiki/Light-Switches#normalmap)
       * [nosurf](https://github.com/isRyven/map-compiler/wiki/Light-Switches#nosurf)
