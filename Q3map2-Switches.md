@@ -1,5 +1,3 @@
-# Q3map2 Switches
-
 Q3map2 has 3 main types of switches used to define options. The general format for usage is:
 
 ```
