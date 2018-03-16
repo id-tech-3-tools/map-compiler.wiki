@@ -1,5 +1,3 @@
-# VIS Switches
-
 ## Fast
 
 Usage: `-fast`
