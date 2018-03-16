@@ -1,5 +1,3 @@
-# Major Switches
-
 ## [[BSP|BSP-Switches]]
 
 Usage: `-bsp [options]`
