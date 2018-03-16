@@ -1,5 +1,3 @@
-# BSP Stage Switches
-
 ## Altsplit
 
 Usage: `-altsplit`
