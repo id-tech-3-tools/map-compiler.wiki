@@ -108,49 +108,79 @@ Ignores errors when reading broken/unsupported BSP files, eg. when decompiling.
 
 Usage: `-fs_basepath <path/to/game>`
 
-Defines the path from which q3map2 reads assets from. You can define up to __10__ of these, each definition starting with `-fs_basepath`.
+Defines the base path of the game directory, usually should be set as a game installation path where the game engine resides. You can define up to __10__ custom paths, each definition starting with `-fs_basepath`. Each of the path will be concatenated with default base game directory (eg. `baseq3`) and any manually set `-fs_game` option to generate final path to the game assets.
+
+Example usage:  
+* `-fs_basepath ~/games/ioquake3`
+* `-fs_basepath C:/games/ioquake3`
 
 ## FS_Forbiddenpath
 
-Usage: `-fs_forbiddenpath <path/to/folder>`
+Usage: `-fs_forbiddenpath <directory>`
 
-Stops reading of pak files from specified folder. You can define up to __64__ of these, each definition starting with `-fs_forbiddenpath`.
+Ignores specific directory names and pak files. You can define up to __64__ of these, each definition starting with `-fs_forbiddenpath`. You can also use wildcards: `*` to match any string, or `?` to match any single character.
+
+Example usage:  
+* `-fs_forbiddenpath baseq3`  
+    Forbids reading any assets from default base directory for `quake3`.
+* `-fs_forbiddenpath *main`  
+    Forbids reading any assets from any directory that ends with `main`.
 
 ## FS_Game
 
-Usage: `-fs_game <modname>`
+Usage: `-fs_game <directory>`
 
-Enables support for loading assets from game mod directory in addition to base game directory. `fs_basepath` must be set. You can define up to __10__ of these, each definition starting with `-fs_game`.
+Enables support for loading assets from game mod directory in addition to base game directory. You can define up to __10__ of these, each definition starting with `-fs_game`. Provded paths are then concatenated with each `-fs_basepath` to generate final path to the game assets. For each game, default game directory is set automatically, eg. `baseq3`.
 
 ## FS_Home
 
 Usage: `-fs_home <path/to/home>`
 
-Sets user home path on Linux.
+Sets user home path. It does not being used as an assets path by itself, but rather as an auxiliary path to resolve `fs_homebase`. By default this path is set automatically. On `linux` this refers to `HOME` environment variable. On `windows` dot is used. Nevertheless you can use it on any platform to specify auxiliary directory where `fs_homebase` will be attached to. The created path is processed first in order and counted towards `fs_basepath` limit.
+
+Example usage:  
+* `-fs_home /home/user -fs_homebase ioquake3` -> `/home/user/ioquake3`  
+* `-fs_home /home/user/. -fs_homebase .q3a` -> `/home/user/.q3a`  
+* `-fs_home C:/Users/user/Documents -fs_homebase ETLegacy` -> `C:/Users/user/Documents/ETLegacy`
+
+On linux `fs_home` can be omitted:  
+* `-fs_homebase .q3a` -> `/home/user/.q3a`  
+
+But if you specify one, and need to include `fs_homebase` directory that starts with dot, make sure `fs_home` ends with `/.`, because `fs_homebase` always trims any leading dot. (You can actually set double dot to resolve this.)  
+* `-fs_home /home/user -fs_homebase .q3a` -> `/home/user/q3a`  
+* `-fs_home /home/user/. -fs_homebase .q3a` -> `/home/user/.q3a`  
+* `-fs_home /home/user -fs_homebase ..q3a` -> `/home/user/.q3a`
 
 ## FS_Homebase
 
-Usage: `-fs_homebase <path/to/folder>`
+Usage: `-fs_homebase <path>`
 
-Specifies where the user home directory name is on Linux.
+Specifies a path to base directory relatively to `fs_home` path, eg. `.q3a`. The final path is processed first in order and counted towards `fs_basepath` limit. See more information in `fs_home`.
+    
+Example usage:  
+* `-fs_homebase .q3a` -> `/home/user/.q3a`
 
 ## FS_Homepath
 
-Usage: `-fs_homepath <path/to/home>`
+Usage: `-fs_homepath <path/to/home/base>`
 
-Sets users both `fs_home` and `fs_homebase` on Linux.
+Specifies absolute path to home base path. This is counted towards `-fs_basepath` limit. This does not differs from `-fs_basepath` except that the path is processed first in order.
+
+Example usage:  
+* `-fs_homepath /home/user/.q3a`
+* `-fs_homepath C:/Users/user/Documents/ETLegacy`
 
 ## FS_Nobasepath
 
 Usage: `fs_nobasepath`
 
-Stops loading base paths in VFS.
+Ignores all base paths including the ones that are set automatically, except home base path.
 
 ## FS_Nohomepath
 
 Usage: `fs_nohomepath`
 
-Stops loading home paths in VFS.
+Ignores home base path, including the one set automatically, eg. `~/.q3a` for quake3.
 
 ## FS_Pakpath
 
@@ -158,11 +188,38 @@ Usage: `fs_pakpath <path/to/folder>`
 
 Adds folder to read pak files from. You can define up to __200__ of these, each definition starting with `-fs_pakpath`.
 
+Example usage:  
+* `-fs_pakpath /home/user/.q3a/baseq3`
+
 ## Game
 
-Usage: `-game [gamename]`
+Usage: `-game [id]`
 
 Loads pre-defined settings for specified game. Defaults to `quake3`.
+
+Supported games:
+
+| id              |   Game                          |
+| ----------------|---------------------------------|
+| darkplaces      |   DarkPlaces                    |
+| dq              |   Deluxe Quake (DarkPlaces)     |
+| ef              |   Elite Force                   |
+| et              |   Enemy Territory (Wolfenstein) |
+| etut            |   Urban Terror (ET)             |
+| ja              |   SW Jedi Academy               |
+| jk2             |   SW Jedi Knight II             |
+| nexuiz          |   Nexuiz (DarkPlaces)           |
+| prophecy        |   Prophecy (DarkPlaces)         |
+| qfusion         |   Qfusion                       |
+| quake3          |   Quake III Arena               |
+| quakelive       |   Quake Live                    |
+| reaction        |   Reaction Quake 3              |
+| sof2            |   Soldier of Fortune II         |
+| tenebrae        |   Tenebrae 2 Engine             |
+| tremulous       |   Tremulous                     |
+| unvanquished    |   Unvanquished                  |
+| wolf            |   Return to Castle Wolfenstein  |
+| xonotic         |   Xonotic                       |
 
 ## Help
 
