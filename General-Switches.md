@@ -223,9 +223,9 @@ Supported games:
 
 ## Help
 
-Usage: `-help, -h, --help`
+Usage: `-help, -h, --help, -help [bsp, vis, light]`
 
-Prints usage information.
+Prints general or stage usage information.
 
 ## Import
 
