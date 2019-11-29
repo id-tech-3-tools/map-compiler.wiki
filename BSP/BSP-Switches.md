@@ -134,25 +134,30 @@ Enables more GPU friendly face surface splitting algorithm. Can slightly decreas
 
 Usage: `-meta`
 
-Enables meta surface generation. Always use this.
+Enables meta surface generation. Always use this. This helps to reduce the number of generated draw surfaces by combining adjacent face triangles into a single surface depending on __score__. For instance, adjacent triangles of the same texture has higher __score__ to get __merged__ into a single surface. The less surfaces you get in the end, the higher frames your map will yield. Switches bellow help to configure the score generation behavior.
 
 ## Metaadequatescore
 
 Usage: `-metaadequatescore <N>`
 
-Sets adequate meta surface score to `N`.
+Sets adequate meta surface score to `N`.  
+The __adequate score__ is a minimum threshold for merging a possible triangle with current surface, only if no other __good score__ candidates were found.  
+Default value is `110000`. (The bigger the value the more triangles you filter out).
 
 ## Metagoodscore
 
 Usage: `-metagoodscore <N>`
 
-Sets good meta surface score to `N`.
+Sets good meta surface score to `N`.  
+The __good score__ is a threshold for merging a possible triangle with current surface.    
+Default value is `120200`. (The bigger the value the more triangles you filter out).
 
 ## Metamaxbboxdistance
 
 Usage: `-metamaxbboxdistance <N.N>`
 
-Sets maximum meta bounding box distance to `N.N`.
+Increases the meta bounding box distance for `N.N` units.  
+The bigger the bounding box is, the higher chances to get __good score__ is.
 
 ## Mi
 
